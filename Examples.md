@@ -66,7 +66,7 @@ _puffers_, _rakes_, _spaceships_, and _oscilators_ (and a **boatload**
 of _gliders_) to find prime numbers. It looks like (after about 1200 
 generations):
 
-![Prime number generator](images/Primer.png)
+![Prime number generator](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Primer.png?raw=true)
 
 At the bottom left it spits out a series of _lightweight spaceships_
 representing prime numbers. (2, 3, 5, 7 ....) and if you let it run
@@ -74,7 +74,7 @@ for 5000 generations, the _oscilator_ at the bottum  will look continue
 to let through only _spaceships_ that represent prime numbers 
 (... 11, 13, 17, 19, 23, 29, 31, 37, 39, ...):
 
-![Primer at generation 5418](images/Primer@5418.png)
+![Primer at generation 5418](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Primer@5418.png?raw=true)
 
 There are other computational patterns, like one that calculates
 the number π (Pi) (**Examples**->**Computational**->**Compute Pi**),
