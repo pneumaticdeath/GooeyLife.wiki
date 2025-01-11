@@ -3,15 +3,15 @@
 The screen looks like (on a mac)
 ![Mac Screen](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Mac_Screen.png?raw=true)
 or (on linux)
-![Linux Screen](images/Linux_Screen.png)
+![Linux Screen](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Linux_Screen.png?raw=true)
 
 Things to notice.  The menus at the top
 
-![Menus](images/Mac_Menus.png)
+![Menus](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Mac_Menus.png?raw=true)
 
 and the control bar near the top of the window
 
-![Control Bar](images/Control_Bar.png)
+![Control Bar](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Control_Bar.png?raw=true)
 
 The important menus are **File** and **Examples**.
 
@@ -26,11 +26,13 @@ Nothing will do much interesting at this point, because there are no living cell
 Click the checkbox for *Edit Mode* and click somewhere on the screen to make a living cell.  You can 
 play with this, but try making this pattern:
 
-![Simple Pattern](images/Simple_Pattern.png)
+![Simple Pattern](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Simple_Pattern.png?raw=true)
 
-and then press the single step button ![Single Step](images/Single_Step.png).  and it will evolve into
+and then press the single step button 
+![Single Step](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Single_Step.png?raw=true). 
+and it will evolve into
 
-![Simple First Generation](images/Simple_First_Gen.png)
+![Simple First Generation](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Simple_First_Gen.png?raw=true)
 
 Now feel free to press the Run button ![Run](images/Run_Button.png) and watch it evolve.  If you haven't
 disabled Auto-Zoom, it should automatically zoom out to keep the whole pattern in the window.
@@ -38,7 +40,7 @@ disabled Auto-Zoom, it should automatically zoom out to keep the whole pattern i
  After about 190 generations you can stop it by pressing the Run button again (though now it will be labeled
 **Pause**).  It'll reach a stable (though not static) pattern:
 
-![Simple Stable Pattern](images/Simple_Stable.png)
+![Simple Stable Pattern](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Simple_Stable.png?raw=true)
 
 Most patterns will eventually reach a point where they go into a simple repeating pattern (like the
 *Blinkers* of 3 cells that flip back and forth), a completely static pattern like the blocks of 4,
@@ -46,7 +48,7 @@ or may even die out entirely. But that's not always the case...
 
 Try loading the **Glider** example going to **Example**->**Simple**->**Glider** in the menus. It'll look like 
 
-![Glider](images/Glider.png)
+![Glider](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Glider.png?raw=true)
 
 Just like the icon of the program if you switch to "Circle" shapes. It's a  deceptively simple pattern,
 but it turns out to be one of the most important patterns around.  Click **Run** again, and you'll
@@ -58,7 +60,9 @@ While it's no longer visible, it's still there. The grid on which the cells live
 (Actually 2^64 by 2^64 is the limit, but that's almost impossible to reach.)
 
 You can stop the simulation and *click and drag* the glider back onto the screen, or turn auto-zoom back
-on, or click the "zoom to fit" ![Zoom to fit](images/Zoom_To_Fit.png). to bring it back onto the screen.
+on, or click the "zoom to fit" 
+![Zoom to fit](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Zoom_To_Fit.png?raw=true)
+to bring it back onto the screen.
 
 You can play with the cell shapes if you like, but the only other control is the _Speed_ control.  Bring
 up the **Example**->**Simple**->**Blinker** example, turn auto-zoom back on (if it's off) and then click
@@ -72,4 +76,4 @@ the system to calculate >300 generations/second, most complex patterns will max 
 power at much slower speeds.  Check out the **Target GPS** and **Actual GPS** display in the lower right
 if you want statistics.
 
-Now let's explore more of the [Examples](Examples.md)
+Now let's explore more of the [Examples](Examples)
