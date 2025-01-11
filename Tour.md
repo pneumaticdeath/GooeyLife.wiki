@@ -1,7 +1,7 @@
 # Tour of GooeyLife
 
 The screen looks like (on a mac)
-![Mac Screen](images/Mac_Screen.png)
+![Mac Screen](Documentation/images/Mac_Screen.png)
 or (on linux)
 ![Linux Screen](images/Linux_Screen.png)
 
