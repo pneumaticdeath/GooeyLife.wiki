@@ -4,8 +4,8 @@
 
 The easiest way to install the program is to see if we have a binary on the
 [Releases](https://github.com/pneumaticdeath/GooeyLife/releases) page. Unfortunately
-I don't currently have a windows build environment, so I have only an untested pre-packaged 
-binary for Microsoft Windows.  MacOS builds aren't signed because my application
+I don't currently have a windows test environment, so I have only untested pre-packaged 
+binaries for Microsoft Windows.  MacOS builds aren't signed because my application
 to the Apple Developer program is still pending.
 
 ## Building from source
