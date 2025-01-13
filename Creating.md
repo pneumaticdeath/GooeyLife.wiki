@@ -22,7 +22,7 @@ a [Methuselah](https://conwaylife.com/wiki/Methuselah).
 If you find an interesting pattern, you can save it using
 **File**->**Save**, in a [RLE](https://conwaylife.com/wiki/Run_Length_Encoded)
 file. (Be sure to end the filename with '.rle' or you'll
-have trouble reloading it.)
+have trouble loading it later.)
 
 ## Other file formats
 
