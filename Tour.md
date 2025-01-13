@@ -18,8 +18,6 @@ The control bar near the top of the window
 
 ![Control Bar](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Control_Bar.png?raw=true)
 
-The important menus are **File** and **Examples**.
-
 The control bar has a number of buttons and widgets
 * On the left you can run the simulation or move the simulation forward (or backward) a single generation.
 * Next are a group of controls to allow you to zoom in on a large population of cells, but we'll leave those alone for now.
@@ -27,7 +25,7 @@ The control bar has a number of buttons and widgets
 * And a slider to allow you to control the speed of the simulation while running.
 
 Nothing will do much interesting at this point, because there are no living cells.  Let's change that.
-Click the checkbox for *Edit Mode* and click somewhere on the screen to make a living cell.  You can 
+Select **Sim**->**Edit Mode**, and then and click somewhere on the screen to make a living cell.  You can 
 play with this, but try making this pattern:
 
 ![Simple Pattern](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Simple_Pattern.png?raw=true)
@@ -41,8 +39,8 @@ and it will evolve into
 Now feel free to press the Run button ![Run](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Run_Button.png?raw=true) and watch it evolve.  If you haven't
 disabled Auto-Zoom, it should automatically zoom out to keep the whole pattern in the window.
 
- After about 190 generations you can stop it by pressing the Run button again (though now it will be labeled
-**Pause**).  It'll reach a stable (though not static) pattern:
+ After about 190 generations you can stop it by pressing the Run button again (though now it will be labeled with a
+**Pause** symbol).  It'll reach a stable (though not static) pattern:
 
 ![Simple Stable Pattern](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Simple_Stable.png?raw=true)
 
@@ -56,8 +54,8 @@ Try loading the **Glider** example going to **Example**->**Simple**->**Glider** 
 
 Just like the icon of the program if you switch to "Circle" shapes. It's a  deceptively simple pattern,
 but it turns out to be one of the most important patterns around.  Click **Run** again, and you'll
-notice it starts to walk or _glide_ off toward the lower right side of the screen. You can use the
-**Edit Mode** to add a blinker of block to prove that it's moving.  You can also turn off **Auto-Zoom**
+notice it starts to walk or _glide_ off toward the lower right side of the screen. You can use
+**Edit Mode** to add a blinker or block to prove that it's moving.  You can also turn off **Auto-Zoom**
 and watch it walk right off the screen.
 
 While it's no longer visible, it's still there. The grid on which the cells live is effectively infinite.
@@ -74,7 +72,7 @@ up the **Example**->**Simple**->**Blinker** example, turn auto-zoom back on (if 
 The range of possible updates is 1 generation/second on the right, to a little over 300 generations/second
 on the left.
 
-Note: While it's possible to calculate 300 generations/second on simple patterns, the display refresh is
+Note: While it's possible to calculate over 300 generations/second on simple patterns, the display refresh is
 limited to 60hz by default because of limitations with the graphics framework.  Also, while you can ask
 the system to calculate >300 generations/second, most complex patterns will max out available processor
 power at much slower speeds.  Check out the **Target GPS** and **Actual GPS** display in the lower right
