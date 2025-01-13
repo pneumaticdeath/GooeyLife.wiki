@@ -62,9 +62,7 @@ While it's no longer visible, it's still there. The grid on which the cells live
 (Actually 2^64 by 2^64 is the limit, but that's almost impossible to reach.)
 
 You can stop the simulation and *click and drag* the glider back onto the screen, or turn auto-zoom back
-on, or click the "zoom to fit" 
-![Zoom to fit](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Zoom_To_Fit.png?raw=true)
-to bring it back onto the screen.
+on, or select **Sim**->**Zoom to fit** to bring it back onto the screen.
 
 You can play with the cell shapes if you like, but the only other control is the _Speed_ control.  Bring
 up the **Example**->**Simple**->**Blinker** example, turn auto-zoom back on (if it's off) and then click
