@@ -34,7 +34,7 @@ and it will evolve into
 
 ![Simple First Generation](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Simple_First_Gen.png?raw=true)
 
-Now feel free to press the Run button ![Run](images/Run_Button.png) and watch it evolve.  If you haven't
+Now feel free to press the Run button ![Run](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Run_Button.png?raw=true) and watch it evolve.  If you haven't
 disabled Auto-Zoom, it should automatically zoom out to keep the whole pattern in the window.
 
  After about 190 generations you can stop it by pressing the Run button again (though now it will be labeled
