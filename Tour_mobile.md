@@ -75,4 +75,4 @@ power at much slower speeds, and if you ask too much of the processor, it may im
 Check out the **Target GPS** and **Actual GPS** display in the lower part of the display if you to know
 what you're asking, and what you're getting.
 
-Now let's explore more of the [Examples](Examples_mobile)
+Now let's explore more of the [Examples](Examples)
