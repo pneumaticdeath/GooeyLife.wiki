@@ -25,8 +25,8 @@ The control bar has a number of buttons and widgets
 * And a slider to allow you to control the speed of the simulation while running.
 
 Nothing will do much interesting at this point, because there are no living cells.  Let's change that.
-Select **Sim**->**Edit Mode**, and then and click somewhere on the screen to make a living cell.  You can 
-play with this, but try making this pattern:
+It should be in **Ediiting** mode already, but in case it isn't, select **Sim**->**Edit Mode**. 
+Now click somewhere on the screen to make a living cell.  You can play with this, but try making this pattern:
 
 ![Simple Pattern](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Simple_Pattern.png?raw=true)
 
