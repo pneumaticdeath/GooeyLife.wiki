@@ -8,7 +8,7 @@ The app looks like
 There is a hamburger menu on the upper left, and it lets you control the simulation.
 ![Menu](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Android_menu.png?raw=true)
 
-* **File** To load a save your own pattersn, control the displayed tabs, or get info about a loaded pattern.
+* **File** To load a save your own patterns, control the displayed tabs, or get info about a loaded pattern.
 * **Sim** To control some aspects of the simulation and display
 * **Examples** To load some interesting example patterns. Careful, some can be quite large.
 
