@@ -10,7 +10,7 @@ turn out, thanks to a famous principal of computer science called the
 
 * [Getting Started](Getting_Started) ([mobile](Getting_Started_mobile))
 * [Tour of the Progam](Tour) ([mobile](Tour_mobile))
-* [Examples](Examples) ([mobile](Examples_mobile))
-* [Creating your own](Creating) ([mobile](Createing_mobile))
-* [Loading examples from the web](Loading) (_no mobile version_)
+* [Examples](Examples)
+* [Creating your own](Creating)
+* [Loading examples from the web](Loading)
 * [Reporting Bugs](Bugs)
