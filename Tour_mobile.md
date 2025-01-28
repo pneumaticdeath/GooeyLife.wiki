@@ -1,6 +1,7 @@
 # Tour of the mobile app
 
 The app looks like
+
 ![iOS](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/iOS_Screen.png?raw=true)
 ![Android](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Android_Running.png?raw=true)
 
