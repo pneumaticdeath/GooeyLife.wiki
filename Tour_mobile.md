@@ -2,7 +2,7 @@
 
 The app looks like
 ![iOS](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/iOS_Screen.png?raw=true)
-![Android](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Android_Screen.png?raw=true)
+![Android](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Android_Running.png?raw=true)
 
 There is a hamburger menu on the upper left, and it lets you control the simulation.
 ![Menu](https://github.com/pneumaticdeath/GooeyLife/blob/main/Documentation/images/Android_Screen.png?raw=true)
