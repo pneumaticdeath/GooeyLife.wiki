@@ -8,9 +8,9 @@ pretty simple, but the resulting behaviors can be quite complex. In fact, it's i
 turn out, thanks to a famous principal of computer science called the
 ["halting problem"](https://en.wikipedia.org/wiki/Halting_problem). 
 
-* [Getting Started](Getting_Started)
-* [Tour of the Progam](Tour)
-* [Examples](Examples)
-* [Creating your own](Creating)
-* [Loading examples from the web](Loading)
+* [Getting Started](Getting_Started) ([mobile](Getting_Started_mobile))
+* [Tour of the Progam](Tour) ([mobile](Tour_mobile))
+* [Examples](Examples) ([mobile](Examples_mobile))
+* [Creating your own](Creating) ([mobile](Createing_mobile))
+* [Loading examples from the web](Loading) (_no mobile version_)
 * [Reporting Bugs](Bugs)
